@@ -1,0 +1,47 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# Swift files use 4 spaces
+[*.swift]
+indent_size = 4
+max_line_length = 120
+
+# YAML files use 2 spaces
+[*.{yml,yaml}]
+indent_size = 2
+
+# JSON files use 2 spaces
+[*.json]
+indent_size = 2
+
+# Markdown files use 2 spaces and trim whitespace
+[*.md]
+trim_trailing_whitespace = false
+indent_size = 2
+
+# Shell scripts use 2 spaces
+[*.{sh,bash}]
+indent_size = 2
+
+# Makefiles use tabs
+[Makefile]
+indent_style = tab
+
+# Batch files (Windows)
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# XML files
+[*.{xml,plist}]
+indent_size = 2
