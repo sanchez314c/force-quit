@@ -120,3 +120,6 @@ archive/
 legacy/
 dist/
 build/
+.env.*
+!.env.example
+.venv/

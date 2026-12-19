@@ -24,7 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed SPM build: moved real app code from orphaned `sources/main.swift` into `sources/ForceQUIT/main.swift` (SPM target directory) -- app was compiling dead stub without `@main`
 - Consolidated scripts/: removed 15 redundant build/deploy/utility scripts, kept only `compile-build-dist.sh` and `test.sh`
 - Updated Makefile: all build targets now reference `scripts/compile-build-dist.sh` instead of non-existent `scripts/build.sh` and `scripts/deploy.sh`
-- Updated Mac Pro IP from 192.168.68.55 to 192.168.68.210 across all config files
+- Updated Mac Pro IP from 192.168.1.55 to 192.168.1.210 across all config files
 
 ### Fixed (2026-03-14 -- Forensic Code Quality Audit)
 - CRITICAL: Replaced hardcoded Apple credential placeholders (`YOUR_APPLE_ID`, `YOUR_APP_PASSWORD`) in `scripts/deploy/multi-channel-deployment.sh` deploy orchestrator with `os.environ.get()` calls and explicit missing-variable error
